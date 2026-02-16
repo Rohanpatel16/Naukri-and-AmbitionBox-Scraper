@@ -1,0 +1,3 @@
+User function threw an exception:
+Error: INPUT cannot be empty!
+    at D:\Codinf projets\Apify actor\src\actor.js:11:23

@@ -27,6 +27,7 @@ class Context {
         };
 
         // Public
+        this.scrapers = require('./scrapers');
         this.input = crawlerSetup.rawInput;
         this.env = Object.assign({}, crawlerSetup.env);
         this.customData = crawlerSetup.customData;

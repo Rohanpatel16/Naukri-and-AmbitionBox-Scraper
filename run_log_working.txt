@@ -1,0 +1,126 @@
+Current directory: D:\Codinf projets\Apify actor
+APIFY_LOCAL_STORAGE_DIR: apify_local_storage
+INFO: Configuring the Crawler.
+INFO: Configuration completed. Starting the crawl.
+INFO: AutoscaledPool: Setting max memory of this run to 4031 MB. Use the APIFY_MEMORY_MBYTES environment variable to override it.
+INFO: AutoscaledPool state {"currentConcurrency":0,"desiredConcurrency":2,"systemStatus":{"isSystemIdle":true,"memInfo":{"isOverloaded":false,"maxOverloadedRatio":0.2,"actualRatio":null},"eventLoopInfo":{"isOverloaded":false,"maxOverloadedRatio":0.2,"actualRatio":null},"cpuInfo":{"isOverloaded":false,"maxOverloadedRatio":0.4,"actualRatio":null},"clientInfo":{"isOverloaded":false,"maxOverloadedRatio":0.2,"actualRatio":null}}}
+INFO: Launching Puppeteer {"ignoreHTTPSErrors":false,"defaultViewport":{"width":1920,"height":1080},"devtools":false,"args":["--no-sandbox","--enable-resource-load-scheduler=false","--user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36"],"headless":false}
+INFO: Navigating to: https://www.naukri.com/teamlease-edtech-overview-5759382
+ERROR: BasicCrawler: handleRequestFunction failed, reclaiming failed request back to the list or queue {"url":"https://www.naukri.com/teamlease-edtech-overview-5759382","retryCount":1}
+  Error: Evaluation failed: SyntaxError: Unexpected token .
+    at ExecutionContext.evaluateHandle (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:124:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ExecutionContext.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:58:20)
+    at async Object.naukriScraper [as naukri] (D:\Codinf projets\Apify actor\src\scrapers\naukri.js:18:20)
+    at async CrawlerSetup._handlePageFunction (D:\Codinf projets\Apify actor\src\crawler_setup.js:207:36)
+    at async PuppeteerCrawler._handleRequestFunction (D:\Codinf projets\Apify actor\node_modules\apify\build\puppeteer_crawler.js:328:20)
+    at async BasicCrawler._runTaskFunction (D:\Codinf projets\Apify actor\node_modules\apify\build\basic_crawler.js:278:13)
+    at async AutoscaledPool._maybeRunTask (D:\Codinf projets\Apify actor\node_modules\apify\build\autoscaling\autoscaled_pool.js:310:13)
+  -- ASYNC --
+    at ExecutionContext.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:144:27)
+    at ExecutionContext.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:58:31)
+    at ExecutionContext.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:145:23)
+    at Frame.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\FrameManager.js:447:20)
+  -- ASYNC --
+    at Frame.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:144:27)
+    at Page.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\Page.js:777:43)
+    at Page.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:145:23)
+    at Object.naukriScraper [as naukri] (D:\Codinf projets\Apify actor\src\scrapers\naukri.js:18:31)
+    at async CrawlerSetup._handlePageFunction (D:\Codinf projets\Apify actor\src\crawler_setup.js:207:36)
+    at ...[truncated]
+INFO: Navigating to: https://www.naukri.com/teamlease-edtech-overview-5759382
+ERROR: BasicCrawler: handleRequestFunction failed, reclaiming failed request back to the list or queue {"url":"https://www.naukri.com/teamlease-edtech-overview-5759382","retryCount":2}
+  Error: Evaluation failed: SyntaxError: Unexpected token .
+    at ExecutionContext.evaluateHandle (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:124:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ExecutionContext.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:58:20)
+    at async Object.naukriScraper [as naukri] (D:\Codinf projets\Apify actor\src\scrapers\naukri.js:18:20)
+    at async CrawlerSetup._handlePageFunction (D:\Codinf projets\Apify actor\src\crawler_setup.js:207:36)
+    at async PuppeteerCrawler._handleRequestFunction (D:\Codinf projets\Apify actor\node_modules\apify\build\puppeteer_crawler.js:328:20)
+    at async BasicCrawler._runTaskFunction (D:\Codinf projets\Apify actor\node_modules\apify\build\basic_crawler.js:278:13)
+    at async AutoscaledPool._maybeRunTask (D:\Codinf projets\Apify actor\node_modules\apify\build\autoscaling\autoscaled_pool.js:310:13)
+  -- ASYNC --
+    at ExecutionContext.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:144:27)
+    at ExecutionContext.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:58:31)
+    at ExecutionContext.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:145:23)
+    at Frame.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\FrameManager.js:447:20)
+  -- ASYNC --
+    at Frame.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:144:27)
+    at Page.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\Page.js:777:43)
+    at Page.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:145:23)
+    at Object.naukriScraper [as naukri] (D:\Codinf projets\Apify actor\src\scrapers\naukri.js:18:31)
+    at async CrawlerSetup._handlePageFunction (D:\Codinf projets\Apify actor\src\crawler_setup.js:207:36)
+    at ...[truncated]
+INFO: Navigating to: https://www.naukri.com/teamlease-edtech-overview-5759382
+ERROR: BasicCrawler: handleRequestFunction failed, reclaiming failed request back to the list or queue {"url":"https://www.naukri.com/teamlease-edtech-overview-5759382","retryCount":3}
+  Error: Evaluation failed: SyntaxError: Unexpected token .
+    at ExecutionContext.evaluateHandle (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:124:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ExecutionContext.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:58:20)
+    at async Object.naukriScraper [as naukri] (D:\Codinf projets\Apify actor\src\scrapers\naukri.js:18:20)
+    at async CrawlerSetup._handlePageFunction (D:\Codinf projets\Apify actor\src\crawler_setup.js:207:36)
+    at async PuppeteerCrawler._handleRequestFunction (D:\Codinf projets\Apify actor\node_modules\apify\build\puppeteer_crawler.js:328:20)
+    at async BasicCrawler._runTaskFunction (D:\Codinf projets\Apify actor\node_modules\apify\build\basic_crawler.js:278:13)
+    at async AutoscaledPool._maybeRunTask (D:\Codinf projets\Apify actor\node_modules\apify\build\autoscaling\autoscaled_pool.js:310:13)
+  -- ASYNC --
+    at ExecutionContext.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:144:27)
+    at ExecutionContext.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:58:31)
+    at ExecutionContext.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:145:23)
+    at Frame.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\FrameManager.js:447:20)
+  -- ASYNC --
+    at Frame.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:144:27)
+    at Page.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\Page.js:777:43)
+    at Page.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:145:23)
+    at Object.naukriScraper [as naukri] (D:\Codinf projets\Apify actor\src\scrapers\naukri.js:18:31)
+    at async CrawlerSetup._handlePageFunction (D:\Codinf projets\Apify actor\src\crawler_setup.js:207:36)
+    at ...[truncated]
+INFO: Navigating to: https://www.naukri.com/teamlease-edtech-overview-5759382
+ERROR: BasicCrawler: handleRequestFunction failed, reclaiming failed request back to the list or queue {"url":"https://www.naukri.com/teamlease-edtech-overview-5759382","retryCount":4}
+  Error: Evaluation failed: SyntaxError: Unexpected token .
+    at ExecutionContext.evaluateHandle (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:124:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ExecutionContext.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:58:20)
+    at async Object.naukriScraper [as naukri] (D:\Codinf projets\Apify actor\src\scrapers\naukri.js:18:20)
+    at async CrawlerSetup._handlePageFunction (D:\Codinf projets\Apify actor\src\crawler_setup.js:207:36)
+    at async PuppeteerCrawler._handleRequestFunction (D:\Codinf projets\Apify actor\node_modules\apify\build\puppeteer_crawler.js:328:20)
+    at async BasicCrawler._runTaskFunction (D:\Codinf projets\Apify actor\node_modules\apify\build\basic_crawler.js:278:13)
+    at async AutoscaledPool._maybeRunTask (D:\Codinf projets\Apify actor\node_modules\apify\build\autoscaling\autoscaled_pool.js:310:13)
+  -- ASYNC --
+    at ExecutionContext.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:144:27)
+    at ExecutionContext.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:58:31)
+    at ExecutionContext.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:145:23)
+    at Frame.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\FrameManager.js:447:20)
+  -- ASYNC --
+    at Frame.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:144:27)
+    at Page.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\Page.js:777:43)
+    at Page.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:145:23)
+    at Object.naukriScraper [as naukri] (D:\Codinf projets\Apify actor\src\scrapers\naukri.js:18:31)
+    at async CrawlerSetup._handlePageFunction (D:\Codinf projets\Apify actor\src\crawler_setup.js:207:36)
+    at ...[truncated]
+INFO: Navigating to: https://www.naukri.com/teamlease-edtech-overview-5759382
+ERROR: BasicCrawler: handleRequestFunction failed, reclaiming failed request back to the list or queue {"url":"https://www.naukri.com/teamlease-edtech-overview-5759382","retryCount":5}
+  Error: Evaluation failed: SyntaxError: Unexpected token .
+    at ExecutionContext.evaluateHandle (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:124:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ExecutionContext.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:58:20)
+    at async Object.naukriScraper [as naukri] (D:\Codinf projets\Apify actor\src\scrapers\naukri.js:18:20)
+    at async CrawlerSetup._handlePageFunction (D:\Codinf projets\Apify actor\src\crawler_setup.js:207:36)
+    at async PuppeteerCrawler._handleRequestFunction (D:\Codinf projets\Apify actor\node_modules\apify\build\puppeteer_crawler.js:328:20)
+    at async BasicCrawler._runTaskFunction (D:\Codinf projets\Apify actor\node_modules\apify\build\basic_crawler.js:278:13)
+    at async AutoscaledPool._maybeRunTask (D:\Codinf projets\Apify actor\node_modules\apify\build\autoscaling\autoscaled_pool.js:310:13)
+  -- ASYNC --
+    at ExecutionContext.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:144:27)
+    at ExecutionContext.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\ExecutionContext.js:58:31)
+    at ExecutionContext.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:145:23)
+    at Frame.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\FrameManager.js:447:20)
+  -- ASYNC --
+    at Frame.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:144:27)
+    at Page.evaluate (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\Page.js:777:43)
+    at Page.<anonymous> (D:\Codinf projets\Apify actor\node_modules\puppeteer\lib\helper.js:145:23)
+    at Object.naukriScraper [as naukri] (D:\Codinf projets\Apify actor\src\scrapers\naukri.js:18:31)
+    at async CrawlerSetup._handlePageFunction (D:\Codinf projets\Apify actor\src\crawler_setup.js:207:36)
+    at ...[truncated]
+INFO: Navigating to: https://www.naukri.com/teamlease-edtech-overview-5759382
+ERROR: Request undefined failed and will not be retried anymore. Marking as failed.
+Last Error Message: Error: Evaluation failed: SyntaxError: Unexpected token .
+INFO: Crawler finished.

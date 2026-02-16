@@ -1,0 +1,6 @@
+Current directory: D:\Codinf projets\Apify actor
+APIFY_LOCAL_STORAGE_DIR: d:\Codinf projets\Apify 
+INPUT loaded is null/undefined!
+User function threw an exception:
+Error: INPUT cannot be empty!
+    at D:\Codinf projets\Apify actor\src\actor.js:15:15

@@ -1,0 +1,19 @@
+Current directory: D:\Codinf projets\Apify actor
+APIFY_LOCAL_STORAGE_DIR: apify_local_storage
+INFO: Configuring the Crawler.
+User function threw an exception:
+Error: Invalid input:
+[
+  {
+    "keyword": "required",
+    "dataPath": "",
+    "schemaPath": "#/required",
+    "params": {
+      "missingProperty": "maxPagesPerCrawl"
+    },
+    "message": "should have required property 'maxPagesPerCrawl'"
+  }
+]
+    at exports.checkInputOrThrow (D:\Codinf projets\Apify actor\src\tools.js:65:23)
+    at new CrawlerSetup (D:\Codinf projets\Apify actor\src\crawler_setup.js:53:38)
+    at D:\Codinf projets\Apify actor\src\actor.js:23:19

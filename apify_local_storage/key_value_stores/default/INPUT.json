@@ -1,0 +1,32 @@
+{
+    "browserLog": false,
+    "closeCookieModals": false,
+    "debugLog": false,
+    "downloadCss": true,
+    "downloadMedia": false,
+    "headless": true,
+    "ignoreCorsAndCsp": false,
+    "ignoreSslErrors": false,
+    "keepUrlFragments": false,
+    "maxConcurrency": 50,
+    "maxRequestRetries": 5,
+    "pageFunctionTimeoutSecs": 120,
+    "pageLoadTimeoutSecs": 120,
+    "maxPagesPerCrawl": 0,
+    "proxyConfiguration": {
+        "useApifyProxy": false
+    },
+    "proxyRotation": "PER_REQUEST",
+    "respectRobotsTxtFile": false,
+    "startUrls": [
+        {
+            "url": "https://www.naukri.com/teamlease-edtech-overview-5759382"
+        }
+    ],
+    "pseudoUrls": [],
+    "linkSelector": "a[href]",
+    "useChrome": true,
+    "waitUntil": [
+        "networkidle0"
+    ]
+}
